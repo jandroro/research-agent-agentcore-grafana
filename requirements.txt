@@ -1,0 +1,4 @@
+strands-agents[otel]
+bedrock-agentcore
+openlit>=1.39
+python-dotenv

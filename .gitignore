@@ -1,0 +1,14 @@
+# Secrets -- never commit real environment values
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+
+# Claude settings
+.claude/
