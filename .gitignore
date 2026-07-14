@@ -7,10 +7,6 @@
 # build context, but that has no effect on git -- it needs its own entry.
 .bedrock_agentcore.yaml
 
-# Internal docs -- not meant for this public repo (e.g. cross-project
-# roadmaps, internal metrics catalogs).
-docs/
-
 # Python
 __pycache__/
 *.py[cod]
