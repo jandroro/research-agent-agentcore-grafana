@@ -1,6 +1,16 @@
 # Secrets -- never commit real environment values
 .env
 
+# AgentCore CLI deployment metadata -- contains AWS account ID, IAM role
+# ARN, ECR repo, and the deployed agent ARN once `agentcore configure` /
+# `agentcore launch` are run. .dockerignore excludes it from the Docker
+# build context, but that has no effect on git -- it needs its own entry.
+.bedrock_agentcore.yaml
+
+# Internal docs -- not meant for this public repo (e.g. cross-project
+# roadmaps, internal metrics catalogs).
+docs/
+
 # Python
 __pycache__/
 *.py[cod]
